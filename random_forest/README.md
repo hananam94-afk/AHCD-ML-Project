@@ -23,7 +23,9 @@ random\_forest/
     └── rf\_val\_per\_class.csv
 ```
 
-The notebook generates `rf\_outputs/` relative to its working directory. The model may instead be distributed through a GitHub release or another accessible artifact link; if so, place it in `rf\_outputs/` before running inference with the saved model.
+The notebook generates `rf_outputs/` relative to its
+working directory. The trained model is hosted separately
+on GitHub Releases.
 
 ## Setup and execution
 
@@ -77,9 +79,41 @@ Inference measurements include preprocessing and classification. Single-image me
 
 ## Saved model and demo
 
-The saved artifact includes preprocessing and the classifier, serialized with cloudpickle and gzip (level 3). Section 10 successfully loaded the model in a separate Python process and reproduced all 200 reference predictions without retraining. Only load trusted pickle artifacts.
+The saved artifact includes preprocessing and the classifier,
+serialized with cloudpickle and gzip (level 3).
 
-For the interactive demo, execute the inference setup in Section 11 after the saved model is available, then set `RUN\_DEMO = True` and run the Gradio launch cell. Draw or upload one isolated Arabic letter. The interface returns the top three predictions and rejects empty inputs. Flagging is disabled. The public link is temporary; do not upload confidential or personal images. The interactive interface was tested in an earlier run; the final fresh run verified inference sanity checks with interactive launch disabled.
+Section 10 successfully loaded the model in a separate
+Python process and reproduced all 200 reference predictions
+without retraining.
+
+### Model download
+
+The trained Random Forest model is available through
+GitHub Releases.
+
+[Download the trained model (104.72 MB)](https://github.com/hananam94-afk/AHCD-ML-Project/releases/download/rf-v1.0.0/rf_ahcd_model.pkl.gz)
+
+After downloading, place `rf_ahcd_model.pkl.gz`
+inside the `rf_outputs/` directory.
+
+Only load trusted pickle artifacts.
+
+### Interactive demo
+
+Execute the inference setup in Section 11 after the saved
+model is available. Set `RUN_DEMO = True` and run the
+Gradio launch cell.
+
+Draw or upload one isolated Arabic letter.
+The interface returns the top three predictions and
+rejects empty inputs.
+
+Flagging is disabled. The public link is temporary.
+Do not upload confidential or personal images.
+
+The interactive interface was tested in an earlier run.
+The final fresh run verified inference sanity checks
+with interactive launch disabled.
 
 ## Exported artifacts
 
