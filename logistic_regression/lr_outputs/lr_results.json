@@ -1,0 +1,91 @@
+{
+  "model": "Logistic Regression",
+  "tier": "A",
+  "primary_metric": "Accuracy",
+  "random_seed": 42,
+  "dataset": {
+    "name": "AHCD",
+    "n_features": 1024,
+    "n_classes": 28,
+    "n_train": 10751,
+    "n_validation": 2688,
+    "n_development": 13439,
+    "n_test": 3360
+  },
+  "best_params": {
+    "C": 0.1
+  },
+  "fixed_params": {
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "final_solver_iterations": 77
+  },
+  "search": {
+    "method": "GridSearchCV",
+    "n_configs": 5,
+    "cv_folds": 3,
+    "grid_C": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "search_time_min": 1.75
+  },
+  "cv_accuracy_mean": 0.3853,
+  "cv_accuracy_std": 0.0074,
+  "cv_macro_f1_mean": 0.3814,
+  "cv_macro_f1_std": 0.0068,
+  "val_accuracy": 0.4122,
+  "val_macro_f1": 0.4083,
+  "test_accuracy": 0.4182,
+  "test_accuracy_ci95": [
+    0.4015,
+    0.4345
+  ],
+  "test_macro_f1": 0.4137,
+  "test_macro_f1_ci95": [
+    0.3965,
+    0.4285
+  ],
+  "test_correct": 1405,
+  "test_errors": 1955,
+  "bootstrap": {
+    "method": "Percentile bootstrap",
+    "n_resamples": 1000,
+    "confidence_level": 0.95,
+    "random_seed": 42
+  },
+  "Hardware": "Intel(R) Xeon(R) CPU @ 2.20GHz | 2 logical CPUs | CPU only",
+  "Training time (s)": 18.64,
+  "Model size on disk (MB)": 0.22,
+  "Single-image latency (ms, median)": 0.73,
+  "Single-image latency (ms, P95)": 0.956,
+  "Batch throughput (images/s)": 75139.64,
+  "Batch size": 256,
+  "benchmark": {
+    "device": "CPU",
+    "dataset": "Validation",
+    "logical_cpu_count": 2,
+    "single_repetitions": 200,
+    "batch_size": 256,
+    "batch_repetitions": 5,
+    "preprocessing_included": true,
+    "warmup_included_in_timing": false
+  },
+  "artifacts": {
+    "model_file": "lr_ahcd_model.pkl.gz",
+    "predictions_file": "lr_test_predictions.csv",
+    "serialization": "cloudpickle + gzip",
+    "compression_level": 3
+  },
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "cloudpickle": "3.1.2"
+  }
+}
