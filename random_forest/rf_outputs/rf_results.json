@@ -23,7 +23,7 @@
     "n_configs": 12,
     "cv_folds": 3,
     "n_estimators_during_search": 200,
-    "search_time_min": 16.98
+    "search_time_min": 16.4
   },
   "cv_accuracy_mean": 0.608,
   "cv_accuracy_std": 0.0058,
@@ -50,11 +50,11 @@
     "random_seed": 42
   },
   "Hardware": "Intel(R) Xeon(R) CPU @ 2.20GHz | 2 logical CPUs | CPU only",
-  "Training time (s)": 53.1,
+  "Training time (s)": 51.38,
   "Model size on disk (MB)": 104.72,
-  "Single-image latency (ms, median)": 36.516,
-  "Single-image latency (ms, P95)": 56.414,
-  "Batch throughput (images/s)": 933.52,
+  "Single-image latency (ms, median)": 31.884,
+  "Single-image latency (ms, P95)": 37.714,
+  "Batch throughput (images/s)": 1560.27,
   "Batch size": 256,
   "benchmark": {
     "device": "CPU",
