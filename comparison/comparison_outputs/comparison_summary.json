@@ -27,11 +27,11 @@
         0.725
       ],
       "test_macro_f1": 0.7101,
-      "Training time (s)": 53.1,
+      "Training time (s)": 51.38,
       "Model size on disk (MB)": 104.72,
-      "Single-image latency (ms, median)": 36.516,
-      "Single-image latency (ms, P95)": 56.414,
-      "Batch throughput (images/s)": 933.52
+      "Single-image latency (ms, median)": 31.884,
+      "Single-image latency (ms, P95)": 37.714,
+      "Batch throughput (images/s)": 1560.27
     },
     "CNN": {
       "val_accuracy": 0.9401,
@@ -43,9 +43,9 @@
       "test_macro_f1": 0.9419,
       "Training time (s)": 372.441,
       "Model size on disk (MB)": 6.602,
-      "Single-image latency (ms, median)": 12.949,
-      "Single-image latency (ms, P95)": 16.548,
-      "Batch throughput (images/s)": 1560.182
+      "Single-image latency (ms, median)": 9.874,
+      "Single-image latency (ms, P95)": 11.696,
+      "Batch throughput (images/s)": 1568.567
     }
   },
   "cnn_three_seed_test_accuracy": {

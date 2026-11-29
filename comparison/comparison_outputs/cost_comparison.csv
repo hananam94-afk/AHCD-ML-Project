@@ -1,4 +1,4 @@
 ,Training time (s),Model size on disk (MB),"Single-image latency (ms, median)","Single-image latency (ms, P95)",Batch throughput (images/s),Parameters / trees
 Logistic Regression,18.64,0.22,0.73,0.956,75139.64,"28,700 weights"
-Random Forest,53.1,104.72,36.516,56.414,933.52,500 trees
-CNN,372.44095489233314,6.601749,12.94923400001835,16.548287449978716,1560.181952807978,"546,844 parameters"
+Random Forest,51.38,104.72,31.884,37.714,1560.27,500 trees
+CNN,372.44095489233314,6.601749,9.87395499998911,11.695533399984011,1568.567437897973,"546,844 parameters"

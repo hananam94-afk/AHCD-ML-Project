@@ -60,16 +60,16 @@ All differences are significant at α = 0.05 after Holm correction.
 
 | Metric | Logistic Regression | Random Forest | CNN |
 |---|---:|---:|---:|
-| Training time | 18.6 s | 53.1 s | 372.4 s (mean per seed) |
+| Training time | 18.6 s | 51.4 s | 372.4 s (mean per seed) |
 | Model size on disk (decimal MB) | 0.22 | 104.72 | 6.60 |
-| Single-image latency, median / P95 | 0.73 / 0.96 ms | 36.5 / 56.4 ms | 12.9 / 16.5 ms |
-| Batch throughput (batch 256) | 75,140 img/s | 934 img/s | 1,560 img/s |
+| Single-image latency, median / P95 | 0.73 / 0.96 ms | 31.9 / 37.7 ms | 9.9 / 11.7 ms |
+| Batch throughput (batch 256) | 75,140 img/s | 1,560 img/s | 1,569 img/s |
 
 Hardware: Intel Xeon CPU @ 2.20 GHz, 2 logical CPUs (Google Colab, no GPU). LR and RF costs come from their own result files (same protocol and hardware type, earlier sessions); the CNN was re-measured in this notebook.
 
 ## Key findings
 
-- **The CNN dominates the Random Forest** in the quality-versus-cost trade-off: 23 points more accurate, about 2.8× faster per image and about 16× smaller.
+- **The CNN dominates the Random Forest** in the quality-versus-cost trade-off: 23 points more accurate, about 3.2× faster per image and about 16× smaller, with similar batch throughput.
 - Logistic Regression is the cheapest model but, at 41.8% accuracy, it is not usable.
 - All models find letters that differ only in dots hardest (ت/ث, ح/خ, ف/ق); the CNN gains most on these families (e.g. ج/ح/خ: 25% → 66% → 92%).
 - 142 test images are misclassified by all three models (73% of the CNN's errors), often with missing, merged or misplaced dots; some may be mislabelled.
