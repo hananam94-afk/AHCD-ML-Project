@@ -1,0 +1,4 @@
+Model A,Model B,"A right, B wrong (b)","A wrong, B right (c)",Chi-square (corrected),Exact p-value,Holm-adjusted p,Significant (α = 0.05)
+CNN,Random Forest,825,51,682.1107305936073,7.225060743996138e-181,7.225060743996138e-181,True
+CNN,Logistic Regression,1778,18,1722.762249443207,0.0,0.0,True
+Random Forest,Logistic Regression,1090,104,812.5837520938023,8.004233435195503e-208,1.6008466870391007e-207,True

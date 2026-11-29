@@ -1,0 +1,4 @@
+Comparison,Accuracy difference,95% CI
+CNN − Random Forest,0.23035714285714282,"[0.2167, 0.2464]"
+CNN − Logistic Regression,0.5238095238095237,"[0.5071, 0.5408]"
+Random Forest − Logistic Regression,0.29345238095238096,"[0.2756, 0.3110]"
