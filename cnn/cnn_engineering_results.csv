@@ -1,0 +1,2 @@
+model,selected_seed,test_accuracy,test_macro_f1,ci_lower,ci_upper,mean_training_time_sec,std_training_time_sec,parameters,model_size_mib,mean_latency_ms,std_latency_ms,median_latency_ms,p95_latency_ms,batch_size,batch_latency_ms,throughput_images_sec,cpu,gpu
+CNN,42,0.9419642857142857,0.9418604914085832,0.9342261904761905,0.9497023809523809,372.44095489233314,4.112287401835505,546844,6.2959184646606445,19.01999307987353,9.175194540674786,16.112023999994562,37.97783360050744,32,48.482338119993074,660.0341741110025,Intel(R) Xeon(R) CPU @ 2.20GHz,Not available
