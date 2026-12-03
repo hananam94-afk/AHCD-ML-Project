@@ -1,0 +1,20 @@
+# Core versions recorded in the final comparison environment
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+tensorflow==2.21.0
+joblib==1.6.0
+
+# Versions recorded in the published demo notebook
+cloudpickle==3.1.3
+gradio==6.32.0
+
+# Supporting dependencies (exact run versions were not recorded)
+matplotlib
+seaborn
+kagglehub
+threadpoolctl
+Pillow
+requests
+ipython
