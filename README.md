@@ -11,19 +11,22 @@ This project compares three machine learning models for recognizing 28 isolated 
 - Shared preprocessing corrects image orientation and normalizes pixel intensities to [0, 1]. The official test set is reserved for final evaluation.
 - Dataset licensing: DbCL v1.0 and ODbL v1.0, as documented for AHCD. Refer to the dataset page for applicable terms.
 
+
 ## Repository structure
 
 | Location | Description |
 |---|---|
-| [`01_AHCD_EDA.ipynb`](01_AHCD_EDA.ipynb) | Exploratory data analysis, cleaning, preprocessing and data splitting |
+| [`eda/AHCD_EDA.ipynb`](eda/AHCD_EDA.ipynb) | Exploratory data analysis, cleaning, preprocessing and data splitting |
 | [`logistic_regression/`](logistic_regression/) | LR training, tuning, evaluation and saved artifacts |
 | [`random_forest/`](random_forest/) | RF training, tuning and evaluation |
 | [`cnn/`](cnn/) | CNN training, tuning, three-seed experiments and saved artifacts |
 | [`comparison/`](comparison/) | Unified evaluation notebook, statistical tests and computational benchmark |
 | [`src/`](src/) | Shared source modules |
 | [`data/`](data/) | Data-related project files |
-| [`AHCD_Demo.ipynb`](AHCD_Demo.ipynb) | Interactive recognition application |
+| [`demo/AHCD_Demo.ipynb`](demo/AHCD_Demo.ipynb) | Interactive recognition application |
+| [`report/`](report/) | Final project report (PDF) |
 | [`requirements.txt`](requirements.txt) | Python dependencies and recorded version pins |
+
 
 ## Setup and execution
 
@@ -46,11 +49,13 @@ In Colab, use `%pip install -r /content/AHCD-ML-Project/requirements.txt` after 
 
 ### Recommended notebook order
 
-1. Run [`01_AHCD_EDA.ipynb`](01_AHCD_EDA.ipynb) to reproduce data exploration and the shared split.
-2. Run the training notebooks in [`logistic_regression/`](logistic_regression/), [`random_forest/`](random_forest/) and [`cnn/`](cnn/). The three models can be trained independently after the data split is prepared.
-3. Run [`comparison/05_AHCD_Model_Comparison.ipynb`](comparison/05_AHCD_Model_Comparison.ipynb) to reload all trained models, verify predictions, evaluate the official test set and benchmark inference under the same CPU conditions.
-4. Run [`AHCD_Demo.ipynb`](https://colab.research.google.com/github/hananam94-afk/AHCD-ML-Project/blob/main/AHCD_Demo.ipynb) to launch the interactive application. The final intended deployment uses CNN only.
 
+1. Run [`eda/AHCD_EDA.ipynb`](eda/AHCD_EDA.ipynb) to reproduce data exploration and the shared split.
+2. Run the training notebooks in [`logistic_regression/`](logistic_regression/), [`random_forest/`](random_forest/) and [`cnn/`](cnn/). The three models can be trained independently after the data split is prepared.
+3. Run the final model comparison notebook in [`comparison/`](comparison/) to reload all trained models, verify predictions, evaluate the official test set and benchmark inference under the same CPU conditions.
+4. Run [`demo/AHCD_Demo.ipynb`](https://colab.research.google.com/github/hananam94-afk/AHCD-ML-Project/blob/main/demo/AHCD_Demo.ipynb) to launch the interactive application. The final demo uses CNN only.
+
+The dataset is downloaded programmatically using KaggleHub (`mloey1/ahcd1`). Training code is retained in the model notebooks. The comparison and demo use saved models, so repeating the training experiments is not necessary for inference.
 
 
 ## Saved model artifacts
