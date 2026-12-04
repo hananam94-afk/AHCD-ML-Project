@@ -1,0 +1,16 @@
+model,true_class,predicted_class,count
+Logistic Regression,9,8,36
+Logistic Regression,3,4,29
+Logistic Regression,16,17,29
+Logistic Regression,11,10,27
+Logistic Regression,17,16,27
+Random Forest,11,10,37
+Random Forest,4,3,35
+Random Forest,9,8,33
+Random Forest,15,14,30
+Random Forest,3,4,29
+CNN,3,4,11
+CNN,4,3,9
+CNN,6,5,9
+CNN,20,21,8
+CNN,11,9,7
