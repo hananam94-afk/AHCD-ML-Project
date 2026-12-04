@@ -1,5 +1,0 @@
-Highest test accuracy: CNN (94.20%).
-Lowest median latency: Logistic Regression (0.813 ms).
-Smallest saved artifact: Logistic Regression (0.223 MB).
-Highest median batch throughput: Logistic Regression (116407.3 images/s).
-For an accuracy-prioritized demonstration, CNN is the preferred candidate, subject to the measured latency and storage requirements.
