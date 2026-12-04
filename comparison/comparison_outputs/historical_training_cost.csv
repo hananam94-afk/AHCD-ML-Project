@@ -1,0 +1,4 @@
+model,reported_training_time_s,procedure
+Logistic Regression,18.64,Final development-set fit
+Random Forest,51.38,Final development-set fit
+CNN,372.44095489233314,Mean per seed; training/validation
