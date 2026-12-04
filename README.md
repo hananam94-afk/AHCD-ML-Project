@@ -92,7 +92,7 @@ CNN achieved the highest recognition accuracy while requiring less storage and l
 
 The final CNN application uses Gradio. Users can draw or upload a single Arabic character. External inputs are converted to grayscale, checked for blank content, cropped, resized, centred and transformed to the expected 32 × 32 model input. The interface displays the preprocessed image, predicted character, top-three class probabilities and model inference latency.
 
-Open the [demo notebook in Colab](https://colab.research.google.com/github/hananam94-afk/AHCD-ML-Project/blob/main/AHCD_Demo.ipynb), run its cells and open the generated Gradio URL. Shared Gradio URLs are temporary.
+Open the [demo notebook in Colab](https://colab.research.google.com/github/hananam94-afk/AHCD-ML-Project/blob/main/demo/AHCD_Demo.ipynb), run its cells and open the generated Gradio URL. Shared Gradio URLs are temporary.
 
 ## Reproducibility and limitations
 
