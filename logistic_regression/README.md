@@ -106,9 +106,7 @@ Logistic Regression is the simplest reasonable model: it sets the minimum accura
 
 The model **underfits**: training accuracy (≈ 54%) and CV accuracy (≈ 39%) converge at a low level, because the decision boundaries are linear in pixel space and every pixel is tied to a fixed position. It confuses letters that differ only in dots (ط/ظ, د/ذ, ت/ث, ر/ز), small or off-centre letters, and makes confident wrong predictions (probabilities are not calibrated). External handwriting performance has not been systematically evaluated, and demographic subgroup evaluation is not possible with the available writer metadata. Section 12 discusses the licence, consent, Saudi PDPL, fairness, security and limitations. The model is intended for isolated-letter recognition and educational demonstration, not document recognition or high-stakes decisions.
 
-## Reuse acknowledgement
 
-The notebook structure, shared preprocessing, benchmark protocol and demo image-preparation code follow the team's Random Forest notebook (`random_forest/AHCD_RandomForest_TireB.ipynb`) so that all models are documented and measured in the same way.
 
 ## Reference
 
