@@ -108,7 +108,7 @@ The model **underfits**: training accuracy (≈ 54%) and CV accuracy (≈ 39%) c
 
 ## Reuse acknowledgement
 
-The notebook structure, shared preprocessing, benchmark protocol and demo image-preparation code follow the team's Random Forest notebook (`random_forest/AHCD_RandomForest_Final.ipynb`) so that all models are documented and measured in the same way.
+The notebook structure, shared preprocessing, benchmark protocol and demo image-preparation code follow the team's Random Forest notebook (`random_forest/AHCD_RandomForest_TireB.ipynb`) so that all models are documented and measured in the same way.
 
 ## Reference
 

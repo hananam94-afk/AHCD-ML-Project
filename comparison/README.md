@@ -32,21 +32,21 @@ comparison/
 │   ├── per_class_recall.csv
 │   ├── top_confusions.csv
 │   ├── *_confusion.csv               # one confusion matrix per model
-│   └── interpretation.txt
-└── comparison_outputs /figures/
-    ├── test_accuracy.png
-    ├── accuracy_vs_latency.png
-    ├── accuracy_vs_size.png
-    ├── p95_latency.png
-    ├── throughput.png
-    ├── confusion_matrices.png
-    └── misclassified_samples.png
+│   ├── interpretation.txt
+│   └── figures/
+│       ├── test_accuracy.png
+│       ├── accuracy_vs_latency.png
+│       ├── accuracy_vs_size.png
+│       ├── p95_latency.png
+│       ├── throughput.png
+│       ├── confusion_matrices.png
+│       └── misclassified_samples.png
 ```
 
 ## How to run
 
 1. Open `AHCD_Models_Comparison.ipynb` in Google Colab with a **CPU runtime**.
-2. Run **Runtime → Run all**. The notebook clones this repository, downloads the AHCD test set with KaggleHub and the trained Random Forest model from the repository release (`rf-v1.0.0`), and writes all outputs (tables and figures) to `comparison/comparison_outputs_final/`. The exported results of the run used in the report are stored in the folders listed above.
+2. Run **Runtime → Run all**. The notebook clones this repository, downloads the AHCD test set with KaggleHub and the trained Random Forest model from the repository release (`rf-v1.0.0`), and writes all outputs (tables and figures) to a new folder, `comparison/comparison_outputs_final/`, so the stored results are not overwritten. The exported results of the run used in the report are stored in `comparison/comparison_outputs/`, listed above.
 
 ## Results (test set, 3,360 images)
 
