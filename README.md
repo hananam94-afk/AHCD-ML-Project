@@ -3,6 +3,10 @@ Arabic Handwritten Character Recognition using Machine Learning
 
 This project compares three machine learning models for recognizing 28 isolated handwritten Arabic characters: Logistic Regression (Tier A), Random Forest (Tier B), and a Convolutional Neural Network (Tier C). The comparison considers classification quality, statistical significance, and computational efficiency. CNN is recommended for deployment and is used in the final interactive recognition demo.
 
+## Project Video
+
+[Watch the project presentation and demonstration on Google Drive](https://drive.google.com/file/d/1Qc8seBFtmpYFzfmoP68MaHJ72qQUL3q1/view?usp=sharing)
+
 ## Dataset
 
 - Source: [Arabic Handwritten Characters Dataset (AHCD), Kaggle](https://www.kaggle.com/datasets/mloey1/ahcd1).
